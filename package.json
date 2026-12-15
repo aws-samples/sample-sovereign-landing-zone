@@ -1,0 +1,33 @@
+{
+  "name": "sample-sovereign-landing-zone",
+  "version": "0.1.0",
+  "description": "Small landing zone for the AWS European Sovereign Cloud on AWS Control Tower: Organizations, SCPs, IAM Identity Center, a Transit Gateway hub and account vending",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "diff": "cdk diff"
+  },
+  "keywords": [
+    "aws",
+    "cdk",
+    "sovereign-cloud",
+    "landing-zone",
+    "organizations",
+    "iam-identity-center"
+  ],
+  "author": "Amazon Web Services",
+  "private": true,
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "aws-cdk": "^2.1149.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.278.0",
+    "constructs": "^10.5.0",
+    "source-map-support": "^0.5.21"
+  }
+}

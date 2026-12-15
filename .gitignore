@@ -1,0 +1,16 @@
+# Scratch space for logs, commit messages and experiments
+.scratch/
+
+# Node / CDK
+node_modules/
+cdk.out/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Compiled TypeScript (cdk.json runs dist/bin/app.js)
+dist/
+*.js
+*.d.ts

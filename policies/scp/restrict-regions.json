@@ -1,0 +1,34 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyRequestsOutsideEusc",
+      "Effect": "Deny",
+      "NotAction": [
+        "account:*",
+        "billing:*",
+        "budgets:*",
+        "ce:*",
+        "cur:*",
+        "health:*",
+        "iam:*",
+        "identitystore:*",
+        "organizations:*",
+        "pricing:*",
+        "sso:*",
+        "sso-directory:*",
+        "sts:*",
+        "support:*",
+        "tax:*"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringNotEquals": {
+          "aws:RequestedRegion": [
+            "eusc-de-east-1"
+          ]
+        }
+      }
+    }
+  ]
+}
